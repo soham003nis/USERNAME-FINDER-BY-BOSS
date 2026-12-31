@@ -1,0 +1,4 @@
+# USERFINDER needs no third-party packages.
+# It only uses the Python standard library (Python 3.7 or newer).
+# "pip install -r requirements.txt" is safe to run and installs nothing.
+# MADE BY BOSS
